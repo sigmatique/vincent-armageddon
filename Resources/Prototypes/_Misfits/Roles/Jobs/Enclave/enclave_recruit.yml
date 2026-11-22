@@ -8,6 +8,7 @@
   hideWithoutJobWhitelist: false
   canBeAntag: false
   name: job-name-enclave-recruit
+  overwatchCategory: OverwatchEnclaveRecruits
   description: job-description-enclave-recruit
   playTimeTracker: EnclaveRecruit
   supervisors: job-supervisors-none

@@ -5,10 +5,11 @@
   setPreference: true
   jobWhitelistBypassesRoleTimers: true # #Misfits Change
   weight: 98
-  displayWeight: 124
+  displayWeight: 129
   overrideConsoleVisibility: false
   canBeAntag: false
   name: job-name-enclave-junior-scientist
+  overwatchCategory: OverwatchEnclaveScienceMedical
   description: job-description-enclave-junior-scientist
   playTimeTracker: EnclaveJuniorScientist
   requirements:

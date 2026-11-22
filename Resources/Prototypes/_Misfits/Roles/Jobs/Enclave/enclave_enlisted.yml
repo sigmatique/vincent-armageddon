@@ -5,10 +5,11 @@
   setPreference: true
   jobWhitelistBypassesRoleTimers: true # #Misfits Change
   weight: 100
-  displayWeight: 122
+  displayWeight: 123
   overrideConsoleVisibility: false
   canBeAntag: false
   name: job-name-enclave-enlisted
+  overwatchCategory: OverwatchEnclaveEnlisted
   description: job-description-enclave-enlisted
   playTimeTracker: EnclaveEnlisted
   requirements:
@@ -34,7 +35,6 @@
           - Wastelander
       - type: ReplacementAccent
         accent: n14Enclave
-      - type: PowerArmorProficiency
 
 - type: startingGear
   id: EnclaveEnlistedGear
@@ -43,7 +43,7 @@
     head: N14ClothingHeadHatEnclavePeacekeeperCap
     back: N14ClothingBackpackMilitary
     jumpsuit: N14ClothingUniformJumpsuitEnclave
-    outerClothing: N14ClothingOuterPowerArmorAdvanced1
+    outerClothing: N14ClothingOuterEnclaveZuluGruntCombatArmor
     shoes: N14ClothingBootsCombatFilled
     gloves: N14ClothingHandsGlovesCombat
     belt: ClothingBeltMilitary

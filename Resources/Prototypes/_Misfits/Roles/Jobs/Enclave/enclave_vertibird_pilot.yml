@@ -6,11 +6,12 @@
   setPreference: true
   jobWhitelistBypassesRoleTimers: true
   weight: 106
-  displayWeight: 124
+  displayWeight: 127
   showBorder: true
   overrideConsoleVisibility: false
   canBeAntag: false
   name: job-name-enclave-vertibird-pilot
+  overwatchCategory: OverwatchEnclaveNcos
   description: job-description-enclave-vertibird-pilot
   playTimeTracker: EnclaveVertibirdPilot
   requirements:

@@ -1,0 +1,63 @@
+# #Misfits Add - Enclave Combat Medic Specialist role (Corporal through Sergeant Major).
+
+- type: job
+  id: EnclaveNCOCombatMedic
+  setPreference: true
+  hideIfPlaytimeRequirementsNotMet: false # #Misfits Tweak - all jobs visible in selection
+  jobWhitelistBypassesRoleTimers: true
+  weight: 100
+  displayWeight: 125
+  overrideConsoleVisibility: false
+  canBeAntag: false
+  name: job-name-enclave-nco-combat-medic
+  overwatchCategory: OverwatchEnclaveScienceMedical
+  description: job-description-nco-combat-medic
+  playTimeTracker: EnclaveNCOCombatMedic
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species:
+      - Human
+      - Ghoul
+    - !type:CharacterDepartmentTimeRequirement
+      tracker: EnclaveCombatMedic
+      min: 72000 # 20 hours
+  startingGear: EnclaveNCOCombatMedicGear
+  icon: "JobIconEnclaveEnlisted"
+  supervisors: job-supervisors-enclave
+  alwaysUseSpawner: true
+  accessGroups:
+  - EnclaveEnlisted
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NpcFactionMember
+        factions:
+          - Enclave
+          - Wastelander
+      - type: ReplacementAccent
+        accent: n14Enclave
+      - type: PowerArmorProficiency
+      - type: CPRTraining
+
+- type: startingGear
+  id: EnclaveNCOCombatMedicGear
+  equipment:
+    wallet: N14Wallet
+    head: ClothingHeadHatBeretBrigmedic
+    back: N14ClothingBackpackMilitary
+    jumpsuit: N14ClothingUniformJumpsuitEnclave
+    outerClothing: N14ClothingOuterEnclaveCombatArmorMK2
+    shoes: N14ClothingBootsCombatFilled
+    gloves: N14ClothingHandsGlovesCombat
+    belt: ClothingBeltCorpsmanWebbing
+    ears: N14ClothingHeadsetEnclave
+    pocket1: EnclaveSoldierloadoutkits
+    id: N14EnclaveTrooperPipboy
+  satchel: N14ClothingBackpackSatchelMilitaryFilled
+  duffelbag: N14ClothingBackpackDuffelMilitaryFilled
+  storage:
+    back:
+    - N14BoxPlasticFilledMilitary
+
+- type: playTimeTracker
+  id: EnclaveNCOCombatMedic

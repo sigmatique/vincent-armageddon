@@ -102,3 +102,33 @@
   id: OverwatchBosSupport
   name: overwatch-category-bos-support
   sortOrder: 5
+
+- type: overwatchCategory
+  id: OverwatchEnclaveCommand
+  name: overwatch-category-enclave-command
+  sortOrder: 0
+
+- type: overwatchCategory
+  id: OverwatchEnclaveOfficers
+  name: overwatch-category-enclave-officers
+  sortOrder: 1
+
+- type: overwatchCategory
+  id: OverwatchEnclaveNcos
+  name: overwatch-category-enclave-ncos
+  sortOrder: 2
+
+- type: overwatchCategory
+  id: OverwatchEnclaveScienceMedical
+  name: overwatch-category-enclave-scimed
+  sortOrder: 3
+
+- type: overwatchCategory
+  id: OverwatchEnclaveEnlisted
+  name: overwatch-category-enclave-enlisted
+  sortOrder: 4
+
+- type: overwatchCategory
+  id: OverwatchEnclaveRecruits
+  name: overwatch-category-enclave-recruits
+  sortOrder: 5

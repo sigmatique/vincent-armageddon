@@ -9,6 +9,7 @@
   overrideConsoleVisibility: false
   canBeAntag: false
   name: job-name-enclave-nco
+  overwatchCategory: OverwatchEnclaveNcos
   description: job-description-enclave-nco
   playTimeTracker: EnclaveNCO
   requirements:
@@ -40,10 +41,10 @@
   id: EnclaveNCOGear
   equipment:
     wallet: N14Wallet
-    head: N14ClothingHeadHatEnclavePeacekeeperCap
+    head: N14ClothingHeadHatEnclaveZuluCombatHelmet
     back: N14ClothingBackpackMilitary
     jumpsuit: N14ClothingUniformJumpsuitEnclave
-    outerClothing: N14ClothingOuterPowerArmorAdvanced2
+    outerClothing: N14ClothingOuterEnclaveZuluCombatArmorMK2
     shoes: N14ClothingBootsCombatFilled
     gloves: N14ClothingHandsGlovesCombat
     belt: ClothingBeltMilitary

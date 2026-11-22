@@ -5,11 +5,12 @@
   setPreference: true
   jobWhitelistBypassesRoleTimers: true # #Misfits Change
   weight: 112
-  displayWeight: 126
+  displayWeight: 131
   showBorder: true
   overrideConsoleVisibility: false
   canBeAntag: false
   name: job-name-enclave-head-scientist
+  overwatchCategory: OverwatchEnclaveScienceMedical
   description: job-description-enclave-head-scientist
   playTimeTracker: EnclaveHeadScientist
   requirements:

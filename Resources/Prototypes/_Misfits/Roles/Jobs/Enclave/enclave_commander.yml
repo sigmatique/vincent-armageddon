@@ -5,11 +5,12 @@
   setPreference: true
   jobWhitelistBypassesRoleTimers: true # #Misfits Change
   weight: 120
-  displayWeight: 129
+  displayWeight: 134
   showBorder: true
   overrideConsoleVisibility: false
   canBeAntag: false
   name: job-name-enclave-commander
+  overwatchCategory: OverwatchEnclaveCommand
   description: job-description-enclave-commander
   playTimeTracker: EnclaveCommander
   requirements:
