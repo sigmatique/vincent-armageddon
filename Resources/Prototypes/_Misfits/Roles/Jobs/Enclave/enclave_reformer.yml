@@ -37,12 +37,19 @@
         factions:
           - Enclave
           - Wastelander
+      # #Misfits Add - command voice: bigger chat text
+      - type: SpeechFontOverride
+        fontSizeBonus: 4
       - type: ReplacementAccent
         accent: n14Enclave
       - type: FactionRoster # #Cythisiax Added - replaces the Recruit verb: roster GUI to recruit, promote and demote Enclave personnel
         roster: Enclave
         action: ActionOpenFactionRosterEnclave
       - type: PowerArmorProficiency
+  # #Cythisiax Added - rank pins this job works up through, by hours played
+  rank:
+    pins:
+    - { pin: ClothingNeckPinEnclaveGeneral }
 
 # #Misfits Change - Reformer/General keeps Hellfire Advanced PA (Hellfire is now Reformer/General-exclusive; Commander uses APA MK II).
 - type: startingGear
