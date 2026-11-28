@@ -182,3 +182,123 @@
     wideAnimationRotation: 180
     soundHit:
       path: /Audio/Voice/Human/femalescream_3.ogg
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieLeda
+  name: Leda plushie
+  description: Despite everything, it's still you.
+  components:
+  - type: Sprite
+    sprite: Objects/Fun/CharacterPlushies/plushie_leda.rsi
+    state: plushie_leda
+  - type: EmitSoundOnUse
+    sound:
+      collection: ToySqueak
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      collection: ToySqueak
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      collection: ToySqueak
+  - type: MeleeWeapon
+    wideAnimationRotation: 180
+    soundHit:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieHSVincent
+  name: Head Scribe plushie
+  description: Everyone deserves a home. Except you.
+  components:
+  - type: Sprite
+    sprite: Objects/Fun/CharacterPlushies/plushie_hsvincent.rsi
+    state: plushie_hsvincent
+  - type: EmitSoundOnUse
+    sound:
+      collection: ToySqueak
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      collection: ToySqueak
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      collection: ToySqueak
+  - type: MeleeWeapon
+    wideAnimationRotation: 180
+    soundHit:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieHFVincent
+  name: Head Follower plushie
+  description: Everyone deserves peace and quiet. Except you.
+  components:
+  - type: Sprite
+    sprite: Objects/Fun/CharacterPlushies/plushie_hfvincent.rsi
+    state: plushie_hfvincent
+  - type: EmitSoundOnUse
+    sound:
+      collection: ToySqueak
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      collection: ToySqueak
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      collection: ToySqueak
+  - type: MeleeWeapon
+    wideAnimationRotation: 180
+    soundHit:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+
+- type: entity
+  parent: BasePlushie
+  id: PlushieSCOVincent
+  name: Senior Officer plushie
+  description: "As long as you can help. As long as they are safe. What happens to you: Is Secondary."
+  components:
+  - type: Sprite
+    sprite: Objects/Fun/CharacterPlushies/plushie_scovincent.rsi
+    state: plushie_scovincent
+  - type: EmitSoundOnUse
+    sound:
+      collection: ToySqueak
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      collection: ToySqueak
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      collection: ToySqueak
+  - type: MeleeWeapon
+    wideAnimationRotation: 180
+    soundHit:
+      path: /Audio/Voice/Human/femalescream_3.ogg
